@@ -97,6 +97,7 @@
 - [磁力种子](software/磁力种子.md)
 
 ❓
+- [windows软件](doc/question/windows软件.md)
 - [windows命令](doc/question/windows命令.md)
 - [windows右键快捷栏](doc/question/windows右键快捷栏.md)
 - [windows安全端口](doc/question/windows安全端口.md)
